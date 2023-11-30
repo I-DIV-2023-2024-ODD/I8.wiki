@@ -1,4 +1,1 @@
-Motor sizing
 
-Torque Calculations
- 
